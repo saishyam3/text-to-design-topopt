@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+ollama
+# optional, for the Claude API:
+# anthropic
